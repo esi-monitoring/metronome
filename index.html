@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Step Cadence Metronome</title>
+<title>Step Metronome</title>
 <style>
   :root {
     --bg: #eef1f2;
@@ -312,16 +312,16 @@ c-101 -48 -165 -144 -220 -326 -32 -110 -66 -312 -66 -401 0 -144 44 -328 110
 
   <div class="slider-block">
     <div class="slider-label">
-      <span>Weight near pivot (fast)</span>
-      <span>Weight near top (slow)</span>
+      <span>Fast</span>
+      <span>Slow</span>
     </div>
     <input type="range" id="slider" min="0.01" max="0.99" step="0.001" value="0.5">
     <div class="ticks" id="ticks"></div>
   </div>
 
   <div class="note">
-    Each tick alternates the highlighted foot, like a walking cadence trainer.<br>
-    SPM = steps per minute, one step per swing of the weighted arm.
+    Each tick alternates left/right foot.<br>
+    SPM = steps per minute
   </div>
 
   <div class="brand-footer">Structures | Vibration | Noise | Monitoring</div>
